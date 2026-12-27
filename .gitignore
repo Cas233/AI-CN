@@ -1,0 +1,28 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.ruff_cache/
+.vscode/
+.DS_Store
+
+# Heavy binary artifacts (hosted on GitHub Releases v1.0)
+*.zip
+*.pt
+*.pth
+*.onnx
+
+# Local datasets, training outputs & release staging
+/Datasets/
+/Ket_qua/
+/Ket_qua_gon/
+/Release_GitHub_v1.0/
+/runs/
+
+# Internal docs, drafts & reference notebooks
+/Bao_cao/
+/Code/Code_cu/
+/Mau_tai_lieu_notebook/
+/Yeu_cau/
+/docs/
+/skills/
